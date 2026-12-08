@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F1E9DA">
+<meta name="color-scheme" content="only light">
+<title>What's ready to send, Tue 8 Dec</title>
+<link rel="icon" type="image/png" href="img/aurian-favicon.png">
+<style>
+@font-face{font-family:"AH Cormorant";src:url(fonts/ah-cormorant-garamond.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"AH Cormorant";font-style:italic;src:url(fonts/ah-cormorant-garamond-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"AH Inter";src:url(fonts/ah-inter-tight.woff2) format("woff2");font-display:swap}
+:root{--cream:#F1E9DA;--paper:#FBF7EF;--ink:#1C1915;--soft:#5E564B;--gold:#A9874E;--line:#DCCFB8;--ok:#2F6B3A;--okbg:#E3EEDC;--wait:#8A5A12;--waitbg:#F7E7C6;--fix:#8E2F23;--fixbg:#F4DAD4;--sent:#2D4F7A;--sentbg:#DDE6F2}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 "AH Inter",system-ui,-apple-system,Segoe UI,sans-serif;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.wrap{max-width:1100px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 18px;border-bottom:1px solid var(--line)}
+header img{height:22px}
+header span{font-size:13px;color:var(--soft)}
+h1{font-family:"AH Cormorant",Georgia,serif;font-weight:500;font-size:clamp(34px,4.5vw + 10px,60px);line-height:1.05;margin:26px 0 10px}
+h1 em{font-style:italic;color:var(--gold)}
+h2{font-family:"AH Cormorant",Georgia,serif;font-weight:500;font-size:clamp(28px,2.5vw + 14px,42px);margin:46px 0 4px;line-height:1.1}
+h3{font-size:17px;margin:28px 0 10px}
+.lead{font-size:clamp(17px,1vw + 12px,20px);max-width:720px;margin:0 0 18px}
+.sub{color:var(--soft);margin:0 0 16px;max-width:720px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0 8px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px}
+.tile b{display:block;font-family:"AH Cormorant",Georgia,serif;font-size:44px;line-height:1;font-weight:500}
+.tile span{color:var(--soft);font-size:14px}
+.key{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.t-ok{background:var(--okbg);color:var(--ok)}
+.t-wait{background:var(--waitbg);color:var(--wait)}
+.t-fix{background:var(--fixbg);color:var(--fix)}
+.t-sent{background:var(--sentbg);color:var(--sent)}
+.urgent{background:#1C1915;color:#F1E9DA;border-radius:14px;padding:14px 18px;margin:18px 0 0;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;display:block;background:#e9dfcc}
+.card .in{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .nm{font-weight:600}
+.card .nt{font-size:14px;color:var(--soft)}
+.card a.dl{margin-top:auto;font-size:14px;color:var(--ink);font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:10px;min-height:44px;display:flex;align-items:center;justify-content:center;background:#fff}
+.card a.dl:hover{border-color:var(--gold)}
+.row{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px;display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.row .pic{flex:0 0 150px;display:flex;gap:6px;flex-wrap:wrap}
+.row .pic img{width:150px;height:96px;object-fit:cover;border-radius:8px;display:block}
+.row .pic.multi{flex-basis:316px}
+.row .pic.multi img{width:100px;height:72px}
+.row .tx{flex:1 1 260px;min-width:0}
+.row .tx p{margin:6px 0 0;font-size:15px}
+.row .tx .nm{font-weight:600;font-size:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin:10px 8px 0 0;border-radius:10px;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:600;font-size:14px}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.copy{margin:10px 0 0;border:2px dashed var(--gold);border-radius:12px;background:#fff;padding:12px 14px}
+.copy .lab{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--fix);text-transform:uppercase;margin:0 0 6px}
+.copy pre{margin:0;white-space:pre-wrap;word-break:break-word;font:15px/1.5 "AH Inter",system-ui,sans-serif}
+.copy button{margin-top:10px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--cream);font:600 14px "AH Inter",system-ui,sans-serif;cursor:pointer}
+footer{margin:50px 0 0;padding:18px 0 0;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media (max-width:600px){.row .pic,.row .pic.multi{flex-basis:100%}.row .pic img{width:100%;height:auto}.row .pic.multi img{width:calc(33% - 4px);height:70px}.card img{height:170px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header><img src="img/aurian-logo-black.png" alt="Aurian Haus"><span>For Jürgen · Tue 8 Dec, 10:45am · team only</span></header>
+
+<h1>What's ready to send, <em>right now.</em></h1>
+<p class="lead">Alex, Suzie and the Kollosche team, all on one page. Nothing here has gone to any client.</p>
+
+<div class="tiles">
+  <div class="tile"><b>5</b><span>✅ 111 Hedges pictures Brandon said yes to. Only your yes left.</span></div>
+  <div class="tile"><b>2</b><span>✅ More things Brandon already said yes to, waiting on your yes.</span></div>
+  <div class="tile"><b>11</b><span>⏳ Things still waiting on a yes or being remade.</span></div>
+  <div class="tile"><b>2</b><span>📤 Already sent, waiting on the client.</span></div>
+</div>
+<div class="key">
+  <span class="tag t-ok">✅ Ready: checked, Brandon said yes, needs your yes</span>
+  <span class="tag t-wait">⏳ Waiting on a yes</span>
+  <span class="tag t-fix">🔧 Being remade</span>
+  <span class="tag t-sent">📤 Already sent</span>
+</div>
+
+<!-- ============ SUZIE 111 ============ -->
+<h2>🏡 Suzie · 111 Hedges</h2>
+<p class="sub">Alex is in this group too.</p>
+<div class="urgent">⚡ You said the campaign is already live. Honest picture: there is no 111 film or reel yet, only still pictures. The first film draft is due Fri 11 Dec. The 5 pictures below are what we can hand over today, once you say yes.</div>
+
+<h3>✅ Ready now: 5 pictures, only your yes left</h3>
+<p class="sub">Each one was checked against Suzie's own renders, and Brandon kept it. Tap "Full size" to get the big file.</p>
+<div class="grid">
+  <div class="card"><img src="img/kitchen.jpg" alt="Kitchen and dining" loading="lazy"><div class="in"><span class="tag t-ok">✅ Ready, needs your yes</span><span class="nm">Kitchen and dining</span><span class="nt">Same room as her render, in our warm morning light.</span><a class="dl" href="full/111-Hedges-kitchen-and-dining.jpg" download>⬇ Full size</a></div></div>
+  <div class="card"><img src="img/ensuite.jpg" alt="Ensuite" loading="lazy"><div class="in"><span class="tag t-ok">✅ Ready, needs your yes</span><span class="nm">Ensuite</span><span class="nt">Same room as her render, warm light.</span><a class="dl" href="full/111-Hedges-ensuite.jpg" download>⬇ Full size</a></div></div>
+  <div class="card"><img src="img/entrance.jpg" alt="Front entrance" loading="lazy"><div class="in"><span class="tag t-ok">✅ Ready, needs your yes</span><span class="nm">Front entrance</span><span class="nt">Same room as her render, warm light.</span><a class="dl" href="full/111-Hedges-front-entrance.jpg" download>⬇ Full size</a></div></div>
+  <div class="card"><img src="img/walk-in-robe.jpg" alt="Walk-in robe" loading="lazy"><div class="in"><span class="tag t-ok">✅ Ready, needs your yes</span><span class="nm">Walk-in robe</span><span class="nt">Same room as her render, warm light.</span><a class="dl" href="full/111-Hedges-walk-in-robe.jpg" download>⬇ Full size</a></div></div>
+  <div class="card"><img src="img/pool-terrace.jpg" alt="Pool and terrace" loading="lazy"><div class="in"><span class="tag t-ok">✅ Ready, needs your yes</span><span class="nm">Pool and terrace</span><span class="nt">Version 3. The person on the beach is gone. Brandon tapped "fixed".</span><a class="dl" href="full/111-Hedges-pool-and-terrace.jpg" download>⬇ Full size</a></div></div>
+</div>
+
+<h3>✋ Held back on purpose</h3>
+
+<div class="row">
+  <div class="pic"><img src="img/living-clean.jpg" alt="Living room, people removed" loading="lazy"></div>
+  <div class="tx"><span class="tag t-wait">⏳ Waiting on Brandon's tap</span><p class="nm">Living room and main bedroom</p><p>Brandon kept them, but the copies he kept still show people on the beach, and the rule is an empty beach. A clean living room is made (this one) and waits for his tap. The bedroom still needs another clean.</p></div>
+</div>
+
+<div class="row">
+  <div class="tx"><span class="tag t-fix">🔧 Being remade</span><p class="nm">Outside pictures of the building</p><p>None to send yet. After you kept 3 on Monday, Brandon asked for changes: the street front and roof didn't match her renders. The roof now copies the plans (slats and solar). They're being remade from the new building sheet below.</p></div>
+</div>
+
+<h3>⏳ Still waiting on a yes</h3>
+
+<div class="row">
+  <div class="pic multi"><img src="img/couple-A1.jpg" alt="Couple A" loading="lazy"><img src="img/couple-B1.jpg" alt="Couple B" loading="lazy"><img src="img/couple-C1.jpg" alt="Couple C" loading="lazy"></div>
+  <div class="tx"><span class="tag t-wait">⏳ Waiting on Brandon's swipe</span><p class="nm">The couples, as moments from a video (7 pictures)</p><p>Remade from Brandon's notes: candid, not looking at the camera, on our real beach. He hasn't swiped them yet. Once he and you pick one couple, it goes on Suzie's page.</p></div>
+</div>
+
+<div class="row">
+  <div class="pic multi"><img src="img/sheet-beach.jpg" alt="Profile sheet, beach end" loading="lazy"><img src="img/sheet-street.jpg" alt="Profile sheet, street end" loading="lazy"><img src="img/sheet-ne.jpg" alt="Profile sheet, corner" loading="lazy"></div>
+  <div class="tx"><span class="tag t-wait">⏳ Waiting on Brandon's swipe</span><p class="nm">Our building from every side (6 pictures)</p><p>Made from the plans, with the roof slats and solar panels. Brandon opened it this morning but hasn't said yes yet. This is the base for every new building shot.</p></div>
+</div>
+
+<div class="row">
+  <div class="pic"><img src="img/high-drone.jpg" alt="Very high drone view" loading="lazy"></div>
+  <div class="tx"><span class="tag t-fix">🔧 Being remade</span><p class="nm">Very high drone view</p><p>Brandon said not yet. Gets remade from the building sheet above once that's approved.</p></div>
+</div>
+
+<div class="row">
+  <div class="pic"><img src="img/endcard.jpg" alt="End card layout" loading="lazy"></div>
+  <div class="tx"><span class="tag t-ok">✅ Brandon said yes</span><p class="nm">End card for the films</p><p>Kollosche name and number in the middle, with the same copyright and AI lines as 86 Hedges. This is part of the films, not something to send on its own.</p></div>
+</div>
+
+<div class="row">
+  <div class="tx"><span class="tag t-wait">⏳ Not ready yet</span><p class="nm">Suzie's 111 page (concept, rooms, couples, film ideas, 6 questions)</p><p>It still shows older pictures: the 3 couples Brandon said not yet to, some with people on the beach, and building views he wants changed. Have a look, but don't send it yet.</p><a class="btn ghost" href="https://d43-git.github.io/h111-firstlight-5e0604/" target="_blank" rel="noopener">Open Suzie's page</a>
+  <div class="copy"><p class="lab">Draft, not sent · goes with the page once it's fixed · Brandon sends</p><pre id="m1">Hey, here's where we're up to on 111 Hedges 🙌🏼
+
+Your renders in sunrise light, the ground floor rooms, three couples to choose from &amp; the plan for the film &amp; reels
+
+Have a look &amp; tap your picks at the bottom, the couple is the main one so we can start on the scenes
+
+https://d43-git.github.io/h111-firstlight-5e0604/</pre><button type="button" data-copy="m1">Copy draft</button></div>
+  </div>
+</div>
+
+<!-- ============ SUZIE 86 ============ -->
+<h2>🏙️ Suzie · 86 Hedges</h2>
+
+<div class="row">
+  <div class="tx"><span class="tag t-sent">📤 Already sent</span><p class="nm">Evening reel, new version</p><p>You sent it Mon 7 Dec, 11:31am. No reply from Suzie yet.</p><a class="btn ghost" href="https://f.io/k3FB603f" target="_blank" rel="noopener">Open the Frame.io folder</a></div>
+</div>
+
+<div class="row">
+  <div class="tx"><span class="tag t-ok">✅ Brandon said yes · needs your yes</span><p class="nm">Developer changes page (7 changes, before and after)</p><p>One thing to settle first: the note at the bottom writes Michael's number as 0411 188 815. You said it's always written 04111 888 15. Tell us which, and we'll make it match.</p><a class="btn ghost" href="https://jyrgenh4.github.io/86-hedges-changes-vwax0w/" target="_blank" rel="noopener">Open the changes page</a></div>
+</div>
+
+<!-- ============ ALEX ============ -->
+<h2>🤝 Alex · Kollosche New Projects</h2>
+
+<div class="row">
+  <div class="tx"><span class="tag t-sent">📤 Already sent</span><p class="nm">NALU quote</p><p>Brandon sent it 1 Dec. Alex was meeting the developer. No answer yet. Plan: check again Thu 10 Dec, no chasing before then.</p></div>
+</div>
+
+<div class="row">
+  <div class="tx"><span class="tag t-wait">⏳ Waiting on Alex</span><p class="nm">Marina Mirage sample</p><p>We asked Alex for the renders on Mon 7 Dec. Nothing yet. A short nudge is written for Thu 10 Dec, only if nothing has come in by then.</p>
+  <div class="copy"><p class="lab">Draft, not sent · only Thu 10 Dec if still nothing · Brandon sends</p><pre id="m2">Hey, just checking in on the Marina Mirage renders when you get a chance 🙏🏼
+
+Send whatever you've got &amp; we'll start the sample page</pre><button type="button" data-copy="m2">Copy draft</button></div>
+  </div>
+</div>
+
+<!-- ============ TEAM ============ -->
+<h2>👥 The Kollosche team · Filippa</h2>
+
+<div class="row">
+  <div class="tx"><span class="tag t-wait">⏳ Waiting on Brandon</span><p class="nm">Doug and Kara film, Filippa's fixes</p><p>New version made with her fixes, and checked by a second person on our side. Waiting for Brandon to watch it with sound.</p></div>
+</div>
+
+<div class="row">
+  <div class="tx"><span class="tag t-wait">⏳ Waiting on Brandon's yes</span><p class="nm">Question to Filippa about the hospital toy drop (Wed 16 Dec)</p>
+  <div class="copy"><p class="lab">Draft, not sent · Brandon sends</p><pre id="m3">Hey, quick one on the toy drop at the hospital on Wed 16 Dec
+
+Would you prefer it as its own video, or as the ending of the Community Fund video? 🙌🏼</pre><button type="button" data-copy="m3">Copy draft</button></div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="tx"><span class="tag t-wait">⏳ Waiting on Brandon</span><p class="nm">End of year recap email to Filippa</p><p>Written and sitting in Brandon's work email drafts. Should go before Thursday's shoot.</p></div>
+</div>
+
+<div class="row">
+  <div class="tx"><span class="tag t-wait">⏳ Needs you</span><p class="nm">End of year shoot, Thu 10 Dec, 10:30am, Kollosche office</p><p>We still need your yes that your camera kit is free that morning. Maria will check with you.</p></div>
+</div>
+
+<footer>Made Tue 8 Dec 2026 by Brandon's assistant, from our review list and Brandon's own taps. Nothing on this page has gone to any client. When you're happy with something, just say so in the 111 Hedges chat.</footer>
+</div>
+<script>
+document.querySelectorAll('button[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.copy).innerText;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied ✓'}).catch(function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Cmd+C'});});});
+</script>
+</body>
+</html>
